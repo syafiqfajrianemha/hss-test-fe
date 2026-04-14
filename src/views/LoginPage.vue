@@ -3,7 +3,7 @@ import axios from 'axios'
 import { reactive, ref } from 'vue'
 import { useRouter } from 'vue-router'
 
-const LOGIN_URL = 'http://127.0.0.1:7911/api/login'
+const LOGIN_URL = 'http://127.0.0.1:8000/api/login'
 const TOKEN_KEY = 'auth_token'
 
 const router = useRouter()

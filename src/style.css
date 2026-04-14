@@ -58,10 +58,18 @@ body {
 
 .tasks-card {
   width: min(100%, 640px);
+  display: grid;
+  gap: 18px;
+}
+
+.tasks-header {
+  display: grid;
+  gap: 6px;
+}
+
+.tasks-actions {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
+  justify-content: flex-end;
 }
 
 .eyebrow {
@@ -142,6 +150,72 @@ button.secondary {
   min-width: 120px;
 }
 
+.task-form {
+  display: grid;
+  gap: 10px;
+}
+
+.task-form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.task-form-row input {
+  flex: 1;
+}
+
+.task-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.task-item {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 10px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-title {
+  font-weight: 500;
+}
+
+.task-title.done {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.status-button,
+.danger-button {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.status-button {
+  background: #2f6f5f;
+}
+
+.danger-button {
+  background: #a84234;
+}
+
+.task-empty {
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+  color: var(--muted);
+}
+
 .error-text {
   margin: 4px 0 0;
   color: var(--danger);
@@ -154,9 +228,12 @@ button.secondary {
     padding: 22px;
   }
 
-  .tasks-card {
+  .task-form-row {
     flex-direction: column;
-    align-items: flex-start;
+  }
+
+  .task-item {
+    grid-template-columns: 1fr;
   }
 
   button.secondary {
